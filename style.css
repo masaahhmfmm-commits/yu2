@@ -1,0 +1,67 @@
+:root {
+    --primary-bg: #3c4b5d;
+    --sidebar-bg: #212529;
+    --active-blue: #007bff;
+    --text-muted: #6c757d;
+    --border-color: #dee2e6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tajawal', sans-serif; }
+body { background: #f4f6f9; direction: rtl; overflow-x: hidden; }
+
+/* Boldness Settings - زيادة سماكة الخط */
+h1, h2, .label, .value, th, .app-title { font-weight: 700 !important; }
+
+/* Navbar */
+.top-navbar { background: var(--primary-bg); color: white; padding: 10px 15px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+.nav-right { display: flex; align-items: center; gap: 15px; }
+.app-title { font-size: 16px; }
+
+/* Sidebar */
+.sidebar { position: fixed; top: 0; right: -280px; width: 280px; height: 100vh; background: var(--sidebar-bg); z-index: 2000; transition: 0.3s ease; overflow-y: auto; color: #fff; }
+.sidebar.open { right: 0; }
+.sidebar-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); display: none; z-index: 1500; }
+.sidebar-header { padding: 15px; background: #1a1e21; display: flex; align-items: center; gap: 10px; }
+.sidebar-nav li a { display: flex; align-items: center; gap: 12px; padding: 12px 15px; color: #c2c7d0; text-decoration: none; font-size: 13px; border-bottom: 1px solid #2c3237; }
+.submenu { display: none; background: #2c3237; padding-right: 20px; }
+.has-submenu.open .submenu { display: block; }
+
+/* Student Header Card - محاذاة في الوسط */
+.student-header-card { background: #fff; padding: 25px; text-align: center; border-bottom: 1px solid var(--border-color); }
+.student-header-card h1 { font-size: 20px; color: #000; margin-bottom: 5px; }
+.college-info { color: #000; font-size: 14px; margin-top: 10px; line-height: 1.6; }
+
+/* Tabs */
+.content-tabs { background: #fff; border-bottom: 1px solid var(--border-color); position: sticky; top: 50px; z-index: 900; }
+.tabs-scroll { display: flex; overflow-x: auto; white-space: nowrap; padding: 0 5px; }
+.tab-item { padding: 12px 18px; font-size: 13px; color: #495057; cursor: pointer; border-bottom: 3px solid transparent; }
+.tab-item.active { color: var(--active-blue); border-bottom-color: var(--active-blue); }
+
+/* Data Table Rows - التوسيط والمحاذاة كما في الصور */
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.data-row { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 12px 15px; 
+    border-bottom: 1px solid #eee; 
+    font-size: 14px;
+    background: #fff;
+}
+.label { color: #333; text-align: right; width: 45%; } /* التسمية يمين */
+.value { color: #555; text-align: center; width: 55%; } /* القيمة في المنتصف */
+
+/* Course Table - توسيط كامل */
+.table-responsive-wrapper { overflow-x: auto; padding: 10px; background: #fff; }
+.blue-bar-title { background: #71889a; color: #fff; padding: 10px 15px; font-size: 14px; }
+.courses-table { width: 100%; border-collapse: collapse; min-width: 1100px; }
+.courses-table th { background: #f8f9fa; border: 1px solid #dee2e6; padding: 10px 5px; font-size: 12px; text-align: center; }
+.courses-table td { border: 1px solid #dee2e6; padding: 10px 5px; font-size: 12px; text-align: center; color: #000; }
+.course-name-td { text-align: right !important; padding-right: 10px !important; }
+
+/* Footer */
+.main-footer { padding: 25px; text-align: center; font-size: 12px; color: #666; position: relative; }
+.up-btn { position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: #fff; width: 35px; height: 35px; border-radius: 50%; border: 1px solid #eee; display: flex; align-items: center; justify-content: center; }
+
+/* الألوان الخاصة */
+.red-text { color: #dc3545 !important; }

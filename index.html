@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=no">
+    <title>نظام معلومات الطلبة - جامعة اليرموك</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class="fa-solid fa-xmark" id="closeSidebar"></i>
+            <h2>نظام معلومات الطلبة</h2>
+        </div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li><a href="#"><i class="fa-solid fa-house"></i> الرئيسية</a></li>
+                <li class="has-submenu open">
+                    <a href="javascript:void(0)" class="submenu-toggle">
+                        <i class="fa-solid fa-file-invoice"></i> خدمات التسجيل
+                        <i class="fa-solid fa-chevron-left arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#"><i class="fa-solid fa-list-check"></i> تسجيل المواد</a></li>
+                        <li><a href="javascript:void(0)" class="sidebar-trigger" data-target="courses-survey"><i class="fa-solid fa-file-lines"></i> استطلاع المواد المسجلة</a></li>
+                        <li><a href="#"><i class="fa-solid fa-graduation-cap"></i> إستطلاع العلامات</a></li>
+                        <li><a href="#"><i class="fa-solid fa-question"></i> تقييم الأداء التدريسي</a></li>
+                        <li><a href="#"><i class="fa-solid fa-table"></i> استطلاع جدول الامتحانات</a></li>
+                        <li><a href="#"><i class="fa-solid fa-stopwatch"></i> التسجيل التجريبي</a></li>
+                    </ul>
+                </li>
+                <li class="active"><a href="javascript:void(0)" class="sidebar-trigger" data-target="info"><i class="fa-solid fa-address-card"></i> المعلومات الأساسية</a></li>
+                <li><a href="#"><i class="fa-solid fa-calendar-days"></i> الجدول الدراسي</a></li>
+                <li><a href="javascript:void(0)" class="sidebar-trigger" data-target="finance"><i class="fa-solid fa-dollar-sign"></i> الخدمات المالية</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="main-content">
+        <header class="top-navbar">
+            <div class="nav-right">
+                <i class="fa-solid fa-bars" id="openSidebar"></i>
+                <span class="app-title">نظام معلومات الطلبة</span>
+            </div>
+            <div class="nav-left">
+                <span class="user-id">2025181046</span>
+                <i class="fa-regular fa-circle-user"></i>
+                <span class="user-name">ميار احمد محمد المغايره</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </header>
+
+        <section class="student-header-card">
+            <h1>ميار احمد محمد المغايره</h1>
+            <p>بكالوريوس / عادي</p>
+            <div class="college-info">كلية الحجاوي للهندسة التكنولوجية / قسم هندسة الحاسوب</div>
+        </section>
+
+        <nav class="content-tabs" id="mainTabsNav">
+            <div class="tabs-scroll">
+                <div class="tab-item active tab-trigger" data-target="info">المعلومات الرئيسية</div>
+                <div class="tab-item tab-trigger" data-target="reg-times">أوقات التسجيل</div>
+                <div class="tab-item tab-trigger" data-target="finance">المعلومات المالية</div>
+                <div class="tab-item tab-trigger" data-target="service">معلومات خدمة العلم</div>
+                <div class="tab-item tab-trigger" data-target="notifs">قائمة الاشعارات</div>
+            </div>
+        </nav>
+
+        <main class="data-container">
+            <div class="tab-panel active" id="info">
+                <div class="data-row"><span class="value">ميار احمد محمد المغايره</span><span class="label">الاسم بالعربية</span></div>
+                <div class="data-row"><span class="value">mayar AHMAD MOHAMMAD ALMAGHAIREH</span><span class="label">الاسم بالإنجليزية</span></div>
+                <div class="data-row"><span class="value">2001303940</span><span class="label">الرقم الوطني</span></div>
+                <div class="data-row"><span class="value">انثى</span><span class="label">الجنس</span></div>
+                <div class="data-row"><span class="value">أردنية</span><span class="label">الجنسية</span></div>
+                <div class="data-row"><span class="value">ايدون اربد</span><span class="label">مكان الولادة</span></div>
+                <div class="data-row"><span class="value">11/09/2005</span><span class="label">تاريخ الولادة</span></div>
+                <div class="data-row"><span class="value">الحجاوي للهندسة التكنولوجية</span><span class="label">الكلية</span></div>
+                <div class="data-row"><span class="value">هندسة الحاسوب</span><span class="label">التخصص</span></div>
+                <div class="data-row"><span class="value">يدرس</span><span class="label">الحالة الأكاديمية</span></div>
+                <div class="data-row"><span class="value">_</span><span class="label">المعدل التراكمي</span></div>
+                <div class="data-row"><span class="value">لا</span><span class="label">متوقع تخرجه؟</span></div>
+            </div>
+
+            <div class="tab-panel" id="courses-survey">
+                <div class="survey-header-text">استطلاع المواد المسجلة</div>
+                <div class="table-responsive-wrapper">
+                    <div class="blue-bar-title">المواد المسجلة</div>
+                    <table class="courses-table">
+                        <thead>
+                            <tr>
+                                <th>رمز المساق</th><th>اسم المساق</th><th>الشعبة</th><th>عدد الساعات</th><th>من</th><th>الى</th><th>خارج الخطة</th><th>السبت</th><th>الاحد</th><th>الاثنين</th><th>الثلاثاء</th><th>الاربعاء</th><th>الخميس</th><th>الجمعة</th><th>القاعة</th><th>الشعبة ملغاة</th><th>طريقة تدريس المساق</th><th>المدرس</th><th>الاسقاط الذاتي للمساق</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>SCC 102</td><td class="course-name-td">كيمياء عامة (1) (لطلبة الحجاوي)</td><td>1</td><td>3</td><td>17:30</td><td>18:30</td><td>لا</td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td>0 Oline</td><td>لا</td><td>إلكتروني</td><td>اريج الغول</td><td><select class="drop-sel"><option></option></select></td>
+                            </tr>
+                            <tr>
+                                <td>MATH 101</td><td class="course-name-td">تفاضل وتكامل (1)</td><td>1</td><td>3</td><td>08:30</td><td>09:30</td><td>لا</td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td>مج 371</td><td>لا</td><td>مدمج</td><td>هيام الجراح</td><td><select class="drop-sel"><option></option></select></td>
+                            </tr>
+                            <tr>
+                                <td>HUM 121</td><td class="course-name-td">مهارات الاتصال والتواصل (اللغة العربية)</td><td>8</td><td>3</td><td>15:30</td><td>16:30</td><td>لا</td><td></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td></td><td>0 Oline</td><td>لا</td><td>إلكتروني</td><td>حليمه صالح ابو العسل</td><td><select class="drop-sel"><option></option></select></td>
+                            </tr>
+                            <tr>
+                                <td>IOT 100</td><td class="course-name-td">تأهيل وظيفي (1)</td><td>1</td><td>0</td><td></td><td></td><td>لا</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>0 قاعه</td><td>لا</td><td>وجاهي</td><td>امين جراح</td><td></td>
+                            </tr>
+                            <tr>
+                                <td>PHYS 101</td><td class="course-name-td">فيزياء عامة 1</td><td>5</td><td>3</td><td>11:30</td><td>12:30</td><td>لا</td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td><i class="fa-solid fa-gear"></i></td><td></td><td>P.Hu 204</td><td>لا</td><td>مدمج</td><td>نهاد طشطوش</td><td><select class="drop-sel"><option></option></select></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="tab-panel" id="reg-times">
+                <div class="data-row"><span class="value red-text">23-12-2025 08:30</span><span class="label">موعد التسجيل</span></div>
+                <div class="data-row"><span class="value red-text">28-02-2026</span><span class="label">تاريخ بدء الغرامة</span></div>
+            </div>
+
+            <div class="tab-panel" id="finance">
+                <div class="data-row"><span class="value">المكرمه الملكيه</span><span class="label">جهة الانفاق</span></div>
+                <div class="data-row"><span class="value">للطالب 71</span><span class="label">رصيد التسجيل</span></div>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            جامعة اليرموك - مركز الحاسب والمعلومات
+            <div class="up-btn"><i class="fa-solid fa-chevron-up"></i></div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
